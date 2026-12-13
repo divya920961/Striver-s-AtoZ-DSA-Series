@@ -180,6 +180,17 @@ void pattern6(int n)
         cout << endl;
     }
 }
+void pattern7(int n){
+   int  number=1;
+    for(int i=1;i<=n;i++){
+        for(int j=1;j<=i;j++){
+            cout<<number<<" ";
+            number++;
+        }
+        cout<<endl;
+    }
+}
+
 
 int main()
 {
@@ -196,6 +207,7 @@ int main()
     pattern5(n);
     cout << endl;
     pattern6(n);
+    pattern7(n);
 
     return 0;
 }
