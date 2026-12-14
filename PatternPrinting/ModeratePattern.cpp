@@ -165,7 +165,7 @@ void pattern6(int n)
 
         for (int j = 0; j < (2 * n - even); j++)
         {
-            cout << "- ";
+            cout << "  ";
         }
         even = even + 2;
 

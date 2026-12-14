@@ -38,10 +38,32 @@ void pattern3(int n)
         cout << endl;
     }
 }
+void pattern4(int n)
+{
+    for (int i = 0; i < n; i++)
+    {
 
+        // for space
+        for (int j = 0; j < (n - i - 1); j++)
+        {
+            cout << "  ";
+        }
+        // for alphabets
+        for (char j = 'A'; j <= 'A' + i; j++)
+        {
+            cout << j << " ";
+        }
 
+        // Again for Alphabets
+        for (int j = i - 1; j >= 0; j--)
+        {
 
-
+            char ch = 'A' + j;
+            cout << ch << " ";
+        }
+        cout << endl;
+    }
+}
 
 int main()
 {
@@ -52,6 +74,8 @@ int main()
     pattern2(n);
     cout << endl;
     pattern3(n);
+    cout << endl;
+    pattern4(n);
 
     return 0;
 }
