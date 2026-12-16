@@ -73,15 +73,67 @@ void pattern5(int n)
         {
             if (j >= n - i)
             {
-                char ch='A'+j-1;
+                char ch = 'A' + j - 1;
                 cout << ch << " ";
             }
-            
         }
         cout << endl;
     }
 }
+void pattern6(int n)
+{
 
+    for (int i = 0; i < n; i++)
+    {
+
+        // upper part
+        // star
+        for (int j = 0; j < n - i; j++)
+        {
+            cout << "* ";
+        }
+
+        // space
+
+        for (int j = 0; j < 2 * i; j++)
+        {
+            cout << "  ";
+        }
+
+        // star
+        for (int j = 0; j < n - i; j++)
+        {
+            cout << "* ";
+        }
+        cout << endl;
+    }
+    int space = 2 * n - 2;
+    for (int i = 0; i < n; i++)
+    {
+
+        // Lower part
+        // stars
+        for (int j = 0; j <= i; j++)
+        {
+            cout << "* ";
+        }
+
+        for (int j = 0; j < space; j++)
+        {
+            cout << "  ";
+        }
+        space = space - 2;
+
+        // stars
+
+        for (int j = 0; j <= i; j++)
+        {
+            cout << "* ";
+        }
+
+        cout << endl;
+    }
+}
 int main()
 {
     int n;
@@ -95,6 +147,8 @@ int main()
     pattern4(n);
     cout << endl;
     pattern5(n);
+    cout << endl;
+    pattern6(n);
 
     return 0;
 }
