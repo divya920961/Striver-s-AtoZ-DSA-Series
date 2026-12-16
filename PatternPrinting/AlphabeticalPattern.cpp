@@ -64,6 +64,23 @@ void pattern4(int n)
         cout << endl;
     }
 }
+void pattern5(int n)
+{
+
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 1; j <= n; j++)
+        {
+            if (j >= n - i)
+            {
+                char ch='A'+j-1;
+                cout << ch << " ";
+            }
+            
+        }
+        cout << endl;
+    }
+}
 
 int main()
 {
@@ -76,6 +93,8 @@ int main()
     pattern3(n);
     cout << endl;
     pattern4(n);
+    cout << endl;
+    pattern5(n);
 
     return 0;
 }
