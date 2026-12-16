@@ -134,6 +134,78 @@ void pattern6(int n)
         cout << endl;
     }
 }
+void pattern7(int n)
+{
+
+    // Upper part
+    int space = 2 * n - 2;
+    for (int i = 0; i < n; i++)
+    {
+        // stars
+        for (int j = 0; j <= i; j++)
+        {
+            cout << "* ";
+        }
+
+        for (int j = 0; j < space; j++)
+        {
+            cout << "  ";
+        }
+        space = space - 2;
+
+        // stars
+
+        for (int j = 0; j <= i; j++)
+        {
+            cout << "* ";
+        }
+
+        cout << endl;
+    }
+
+    // Lower part
+    for (int i = 1; i < n; i++)
+    {
+        // star
+        for (int j = 0; j < n - i; j++)
+        {
+            cout << "* ";
+        }
+
+        // space
+        for (int j = 0; j < 2 * i; j++)
+        {
+            cout << "  ";
+        }
+
+        // star
+        for (int j = 0; j < n - i; j++)
+        {
+            cout << "* ";
+        }
+        cout << endl;
+    }
+}
+void pattern8(int n)
+{
+    for (int i = 0; i < n; i++)
+    {
+        for (int j = 0; j < n; j++)
+        {
+            if (j == 0 || i == 0 || j == n-1 || i == n-1)
+            {
+                cout << "* ";
+            }
+            else
+            {
+                cout << "  ";
+            }
+        }
+        cout << endl;
+    }
+}
+
+
 int main()
 {
     int n;
@@ -149,6 +221,9 @@ int main()
     pattern5(n);
     cout << endl;
     pattern6(n);
-
+    cout << endl;
+    pattern7(n);
+    cout<<endl;
+    pattern8(n);
     return 0;
 }
