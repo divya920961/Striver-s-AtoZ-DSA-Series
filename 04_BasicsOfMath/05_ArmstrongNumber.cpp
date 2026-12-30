@@ -3,24 +3,40 @@ using namespace std;
 
 int main()
 {
-
-    int n, v = 0;
+    int n, temp, v = 0, digits = 0;
     cin >> n;
-    int temp=n;
+
+    temp = n;
+
+    int x = n;
+
+    while (x > 0)
+    {
+        digits++;
+        x = x / 10;
+    }
+
+    if (n == 0)
+        digits = 1;
+
     while (n > 0)
     {
-
         int last = n % 10;
+        int power = 1;
 
-        v = v + last * last * last;
+        for (int i = 1; i <= digits; i++)
+        {
+            power = power * last;
+        }
+
+        v = v + power;
         n = n / 10;
     }
-    if(v==temp){
-        cout<<"It is Armstrong number";
 
-    }else{
-        cout<<"It is not Armstrong number";
-    }
+    if (v == temp)
+        cout << "Armstrong number";
+    else
+        cout << "Not Armstrong number";
 
     return 0;
 }
